@@ -1,5 +1,5 @@
-Last successful run: 2026-11-29T13:55:54Z
-feed: 8511
+Last successful run: 2026-11-30T16:30:18Z
+feed: 8507
 matched: 127
 safe: 104
 charger: 15
