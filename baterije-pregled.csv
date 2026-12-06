@@ -35,15 +35,12 @@ CAM-AG10/BP10,45208003346683,260.0,260,pack,10,Blister 10 kom.,160,16,safe,CAM-A
 CAM-CR1616/BP1,44822534717691,96.0,96,single,1,Blister 1 kom.,0,0,safe,CAM-CR1616/BP1,CAMELION Baterija dugmaste litijumske CR1616 — 3 V
 CAM-CR1620/BP5,44822534652155,96.0,96,single,5,Blister 5 kom.,60,60,safe,CAM-CR1620/BP5,CAMELION Baterija dugmaste litijumske CR1620 — 3 V
 CAM-CR2016/BP5,46282453451003,332.0,332,pack,5,Blister 5 kom.,45,9,safe,CAM-CR2016/BP5,CAMELION Baterija dugmaste litijumske CR2016 — 3 V
-CAM-CR2032/BP5,46282434085115,332.0,332,pack,5,Blister 5 kom.,0,0,safe,CAM-CR2032/BP5,CAMELION Baterija dugmaste litijumske CR2032 — 3 V
 CAM-CR2450/BP1,44822535766267,192.0,192,single,1,Blister 1 kom.,29,29,safe,CAM-CR2450/BP1,Camelion dugmasta baterija CR2450 — 3 V
-CAM-ICR18650-2.2/BP1,44822535405819,672.0,672,single,1,1 kom.,0,0,safe,CAM-ICR18650-2.2/BP1,"Industrijska punjiva baterija Camelion 18650 — 2200 mAh, Li-ion 3,6 V"
 CAM-ICR18650-2.5/BP1,48435577028859,777.0,777,single,1,1 kom.,5,5,safe,CAM-ICR18650-2.5/BP1,"Camelion litijum jonska baterija 18650 2.5A 3,7V"
 CAM-ICR18650-2.6/BP1,45244613001467,739.0,739,single,1,1 kom.,29,29,safe,CAM-ICR18650-2.6/BP1,"CAMELION industrijska punjiva baterija — 2600 mAh, 3.6 V"
 CAM-LR03-DIGI-1250/4,46663555875067,304.0,304,pack,4,Blister 4 kom.,132,33,safe,CAM-LR03-DIGI-1250/4,"CAMELION alkalna baterija — AAA, 1.5 V"
 CAM-LR03-PB24,46279171473659,1360.0,1360,pack,24,Box 24 kom.,240,10,safe,CAM-LR03-PB24,CAMELION Baterija alkalne AAA — 1.5 V
 CAM-LR03-SP10-DA,46282498179323,567.0,567,pack,10,Celofan 10 kom.,120,12,safe,CAM-LR03-SP10-DA,CAMELION Baterija alkalne AAA — 1.5 V
-CAM-LR03/BP2,46305766277371,133.0,133,pack,2,Blister 2 kom.,0,0,safe,CAM-LR03/BP2,CAMELION Baterija alkalne AAA — 1.5 V
 CAM-LR06-SP10-DA,46281347727611,567.0,567,pack,10,Celofan 10 kom.,200,20,safe,CAM-LR06-SP10-DA,"Camelion alkalne baterije AA — 1.5 V, 10 kom"
 CAM-LR14/BP2,48990982111483,344.0,344,pack,2,Blister 2 kom.,134,67,safe,CAM-LR14/BP2,"CAMELION alkalna baterija — C, 1.5 V"
 CAM-LR20/BP2,46282507190523,479.0,479,pack,2,Blister 2 kom.,96,48,safe,CAM-LR20/BP2,CAMELION Baterija alkalne D — 1.5 V
@@ -91,19 +88,26 @@ DUR-OPT-LR6/BP8,46279144374523,1222.0,1222,pack,8,Blister 8 kom.,128,16,safe,DUR
 ER14250H/3.6V/1.2,46661186027771,355.0,355,single,1,1 kom.,17,17,safe,ER14250H/3.6V/1.2,FANSO litijumska baterija — 3.6 V
 ER14505H/3.6V/2.7,44822537044219,729.0,729,single,1,1 kom.,3,3,safe,ER14505H/3.6V/2.7,"Fanso litijumska baterija 2.7Ah — 3.6 V, 2700 mAh"
 EVHR22-550C,46361030820091,2016.0,2016,single,1,1 kom.,3,3,safe,EVHR22-550C,"EVERACTIVE punjiva baterija Block (HR6F22) — 550 mAh, 7.4 V"
+GP-189,46305772830971,250.0,250,pack,10,Blister 10 kom.,250,25,safe,GP-189,GP Baterija dugmaste alkalne LR54 — 1.5 V
 GP-23A,44976045818107,96.0,96,single,1,Blister 1 kom.,220,220,safe,GP-23A,GP visokonaponska alkalna baterija 23A — 12 V
 GP-27A,44822531801339,115.0,115,single,1,Blister 1 kom.,354,354,safe,GP-27A,GP Baterija alkalne 27A — 12 V
+GP-85AAAHCE/2BPnd,47317547712763,824.0,824,pack,2,Blister 2 kom.,80,40,safe,GP-85AAAHCE/2BPnd,GP punjive baterije AAA 850 mAh — pak. 2 kom
 GP-910A-U2,46279184449787,229.0,229,pack,2,Blister 2 kom.,54,27,safe,GP-910A-U2,GP Baterija alkalne N — 1.5 V
+GP-A312/6BP,46274319876347,571.0,571,pack,6,Blister 6 kom.,120,20,safe,GP-A312/6BP,"GP Baterija dugmaste za slušni aparat ZA312 — 1.45 V, 6 kom."
 GP-CR1220,44822531834107,96.0,96,single,1,Blister 1 kom.,35,35,safe,GP-CR1220,GP Baterija dugmaste litijumske CR1220 — 3 V
 GP-CR123A-U1,44976045916411,480.0,480,single,1,Blister 1 kom.,129,129,safe,GP-CR123A-U1,GP litijumska baterija CR123A — 3 V
 GP-CR1616,44822531866875,115.0,115,single,1,Blister 1 kom.,47,47,safe,GP-CR1616,GP Baterija dugmaste litijumske CR1616 — 3 V
 GP-CR1620,44976045981947,153.0,153,single,1,Blister 1 kom.,103,103,safe,GP-CR1620,GP dugmasta baterija CR1620 — 3 V
 GP-CR2016,44822531899643,86.0,86,single,1,Blister 1 kom.,94,94,safe,GP-CR2016,GP Baterija dugmaste litijumske CR2016 — 3 V
+GP-CR2025,44923157414139,86.0,86,single,1,Blister 1 kom.,300,300,safe,GP-CR2025,GP dugmasta baterija CR2025 — 3 V
 GP-CR2032,44822531342587,86.0,86,single,1,Blister 1 kom.,1010,1010,safe,GP-CR2032,GP Baterija dugmaste litijumske CR2032 — 3 V
 GP-CR2430,44822531997947,278.0,278,single,1,Blister 1 kom.,48,48,safe,GP-CR2430,GP Baterija dugmaste litijumske CR2430 — 3 V
+GP-SAG13/10,46279183499515,260.0,260,pack,10,Blister 10 kom.,1252,125,safe,GP-SAG13/10,GP Baterija dugmaste alkalne LR44 — 1.5 V
 LS14250/3.6V/1.2,44822537076987,931.0,931,single,1,1 kom.,5,5,safe,LS14250/3.6V/1.2,"Saft LS litijumska baterija 1.2Ah — 3.6 V, 1200 mAh"
+MAX-CR2032/BL5,46305898922235,380.0,380,pack,5,Blister 5 kom.,300,60,safe,MAX-CR2032/BL5,MAXELL Baterija dugmaste litijumske CR2032 — 3 V
 MAX-LR03/BL4,46305769554171,227.0,227,pack,4,Blister 4 kom.,1336,334,safe,MAX-LR03/BL4,MAXELL Baterija alkalne AAA — 1.5 V
 PCS5,47188057194747,1632.0,1632,pack,100,100 komada,200,2,safe,PCS5,Stopica AMP M — pak. 100 kom
+RK-PM81,48554449010939,471.0,471,pack,10,10 kom.,20,2,safe,RK-PM81,"Keramička redna stezaljka 2x4 mm², 15A — pak. 10 kom"
 Renata-317/10BP,46361523519739,1239.0,1239,pack,10,Blister 10 kom.,10,1,safe,RENATA-317/10BP,RENATA Baterija srebro oksid SR516 (AG1) — 1.55 V
 Renata-379/10BP,47406079181051,1143.0,1143,pack,10,Blister 10 kom.,10,1,safe,Renata-379/10BP,Renata srebro oksid baterija SR521 — pak. 10 kom
 SC(F)-1.2/2000,44822533243131,326.0,326,single,4,4 kom.,8,8,safe,SC(F)-1.2/2000,AGENA industrijska baterija punjiva SC — 1.2 V 2000 mAh
