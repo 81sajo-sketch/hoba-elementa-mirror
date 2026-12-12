@@ -1,4 +1,4 @@
-Last successful run: 2026-12-11T21:40:17Z
+Last successful run: 2026-12-12T20:21:47Z
 feed: 8470
 matched: 128
 safe: 108

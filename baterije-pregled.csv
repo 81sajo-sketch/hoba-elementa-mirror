@@ -16,11 +16,11 @@ CMK-422-4,48897516306683,870.0,428,pack,5,10 kom.,1885,188,pakovanje-mismatch,CM
 CT-SET,45021493395707,291.0,288,single,1,100 kom.,80,80,pakovanje-mismatch,CT-SET,Set kablovskih vezica - 100 kom.
 "CT150/3,5/B",45021490839803,145.0,134,single,1,50 kom.,146,146,pakovanje-mismatch,"CT150/3,5/B","Kablovske vezice 150×3,5 mm — pakovanje 50 kom."
 DUR-AG13/BP5,46332412330235,164.0,172,single,5,Blister 10 kom.,76,76,pakovanje-mismatch,DUR-AG13/BP5,Duracell dugmaste baterije LR44 (2kom.) — 1.5 V
-M700AAA,44822531375355,604.0,604,single,1,Blister 4 kom.,36,36,pakovanje-mismatch,M700AAA,HOME Baterija punjiva AAA — 1.2 V 700 mAh
-Renata-CR2430,46972114469115,211.0,211,single,2,Blister 1 kom.,13,13,pakovanje-mismatch,RENATA-CR2430,"RENATA Dugmasta litijumska baterija — CR2430, 3 V"
+M700AAA,44822531375355,604.0,604,single,1,Blister 4 kom.,136,136,pakovanje-mismatch,M700AAA,HOME Baterija punjiva AAA — 1.2 V 700 mAh
+Renata-CR2430,46972114469115,211.0,211,single,2,Blister 1 kom.,23,23,pakovanje-mismatch,RENATA-CR2430,"RENATA Dugmasta litijumska baterija — CR2430, 3 V"
 SC/1.2V/3000,47031362224379,451.0,451,single,4,1 kom.,16,16,pakovanje-mismatch,SC/1.2V/3000,"AGENA Baterija industrijska punjiva — 3000 mAh, 1.2 V"
 4/5SC-1.2V/1300,45510291816699,259.0,259,single,4,4 kom.,12,12,safe,4/5SC-1.2V/1300,"AGENA industrijska punjiva baterija — 1300 mAh, 1.2 V, 5 kom."
-AA/1.2V/1600,47280718643451,230.0,230,single,5,5 kom.,7,7,safe,AA/1.2V/1600,Industrijska punjiva baterija 1600 mAh Agena
+AA/1.2V/1600,47280718643451,230.0,230,single,5,5 kom.,27,27,safe,AA/1.2V/1600,Industrijska punjiva baterija 1600 mAh Agena
 CAM-1220/BP1,44822535438587,96.0,96,single,1,Blister 1 kom.,116,116,safe,CAM-1220/BP1,Camelion dugmasta baterija CR1220 — 3 V
 CAM-1632/BP1,44825207472379,96.0,96,single,1,Blister 1 kom.,41,41,safe,CAM-1632/BP1,Camelion dugmasta baterija CR1632 — 3 V
 CAM-2430/BP1,44822535536891,192.0,192,single,1,Blister 1 kom.,69,69,safe,CAM-2430/BP1,Camelion dugmasta baterija CR2430 — 3 V
@@ -63,12 +63,12 @@ CMK-634,48894117183739,730.0,730,pack,20,20 kom.,1660,83,safe,CMK-634,"Bezvijač
 CMK-635,48894117806331,826.0,826,pack,20,20 kom.,1680,84,safe,CMK-635,"Bezvijačna spojnica-klemna, 5P 0.2-2.5 mm² 450V/32A — pak. 20 kom"
 CMK823-1.5/3P,48897516503291,240.0,240,pack,20,20 kom.,3820,191,safe,CMK823-1.5/3P,"Bezvijačna luster klemna 3P, 400V/5A, 0.2-1.5 mm² — pak. 20 kom"
 CTMB01,45021492904187,327.0,327,pack,100,100 kom.,166401,1664,safe,CTMB01,"PVC držač kablovske vezice — 19 × 19 mm, pak. 100 kom"
-DUR-6LF22/BP1,47476093387003,537.0,537,single,1,Blister 1 kom.,48,48,safe,DUR-6LF22/BP1,Duracell alkalna baterija 9V
+DUR-6LF22/BP1,47476093387003,537.0,537,single,1,Blister 1 kom.,198,198,safe,DUR-6LF22/BP1,Duracell alkalna baterija 9V
 DUR-CR2016/BP5,46279149125883,860.0,860,pack,5,Blister 5 kom.,45,9,safe,DUR-CR2016/BP5,"Duracell dugmaste baterije CR2016 — 3 V, 5 kom"
 DUR-CR2025/BP5,46287957393659,860.0,860,pack,5,Blister 5 kom.,305,61,safe,DUR-CR2025/BP5,"Duracell dugmaste baterije CR2025 — 3 V, 5 kom"
 DUR-CR2032/BP5,47476093354235,172.0,172,single,5,Blister 5 kom.,370,370,safe,DUR-CR2032/BP5,Duracell dugmaste baterije CR2032
 DUR-HA10/BP6,48856668045563,628.0,628,pack,6,Blister 6 kom.,132,22,safe,DUR-HA10/BP6,Duracell baterije za slušni aparat Aid 10 — pak. 6 kom
-DUR-HA13/BP6,48843153473787,628.0,628,pack,6,Blister 6 kom.,66,11,safe,DUR-HA13/BP6,Duracell baterije za slušni aparat Aid 13 — pak. 6 kom
+DUR-HA13/BP6,48843153473787,628.0,628,pack,6,Blister 6 kom.,72,12,safe,DUR-HA13/BP6,Duracell baterije za slušni aparat Aid 13 — pak. 6 kom
 DUR-HA312/BP6,48843158716667,628.0,628,pack,6,Blister 6 kom.,366,61,safe,DUR-HA312/BP6,Duracell baterije za slušni aparat Aid 312 — pak. 6 kom
 DUR-HA675/BP6,48856668930299,628.0,628,pack,6,Blister 6 kom.,150,25,safe,DUR-HA675/BP6,Duracell baterije za slušni aparat Aid 675 — pak. 6 kom
 DUR-LR03/6BP,46279153025275,628.0,628,pack,6,Blister 6 kom.,1842,307,safe,DUR-LR03/6BP,"Duracell alkalne baterije AAA — 1.5 V, 6 kom"
@@ -110,20 +110,20 @@ Renata-379/10BP,47406079181051,1143.0,1143,pack,10,Blister 10 kom.,0,0,safe,Rena
 SC(F)-1.2/2000,44822533243131,326.0,326,single,4,4 kom.,8,8,safe,SC(F)-1.2/2000,AGENA industrijska baterija punjiva SC — 1.2 V 2000 mAh
 SV5,47191389012219,2400.0,2400,pack,100,100 komada,100,1,safe,SV5,"Viljuška AMP 5,3mm — pak. 100 kom"
 T18650/2200,48435576963323,691.0,691,single,1,1 kom.,23,23,safe,T18650/2200,"Technik litijum jonska baterija 18650 2200mAh 3,7V"
-TOSH-TNH-6GLE4C/4BP,68352347373819,841.0,841,pack,4,Blister 4 kom.,36,9,safe,TOSH-TNH-6GLE4C/4BP,"TOSHIBA punjive baterije AA Ni-MH — 1,2 V, 1000 mAh, 4 kom"
+TOSH-TNH-6GLE4C/4BP,68352347373819,841.0,841,pack,4,Blister 4 kom.,160,40,safe,TOSH-TNH-6GLE4C/4BP,"TOSHIBA punjive baterije AA Ni-MH — 1,2 V, 1000 mAh, 4 kom"
 VAR-CR123A/BP1,44822533013755,537.0,537,single,1,Blister 1 kom.,68,68,safe,VAR-CR123A/BP1,VARTA Baterija litijumske CR123A — 3 V
 VAR-CR2016/BP1,44822532980987,144.0,144,single,1,Blister 1 kom.,95,95,safe,VAR-CR2016/BP1,VARTA Baterija dugmaste litijumske CR2016 — 3 V
-VAR-CR2025/BP1,44822532948219,144.0,144,single,1,Blister 1 kom.,129,129,safe,VAR-CR2025/BP1,VARTA Baterija dugmaste litijumske CR2025 — 3 V
-VAR-CR2032/BP1,44822532915451,144.0,144,single,1,Blister 1 kom.,102,102,safe,VAR-CR2032/BP1,VARTA Baterija dugmaste litijumske CR2032 — 3 V
-VAR-HE-LR03/BL4,46282396565755,457.0,457,pack,4,Blister 4 kom.,256,64,safe,VAR-HE-LR03/BL4,VARTA Baterija alkalne mangan AAA — 1.5 V
+VAR-CR2025/BP1,44822532948219,144.0,144,single,1,Blister 1 kom.,329,329,safe,VAR-CR2025/BP1,VARTA Baterija dugmaste litijumske CR2025 — 3 V
+VAR-CR2032/BP1,44822532915451,144.0,144,single,1,Blister 1 kom.,142,142,safe,VAR-CR2032/BP1,VARTA Baterija dugmaste litijumske CR2032 — 3 V
+VAR-HE-LR03/BL4,46282396565755,457.0,457,pack,4,Blister 4 kom.,496,124,safe,VAR-HE-LR03/BL4,VARTA Baterija alkalne mangan AAA — 1.5 V
 VAR-HE-LR06/BL4,46282406396155,457.0,457,pack,4,Blister 4 kom.,320,80,safe,VAR-HE-LR06/BL4,VARTA Baterija alkalne mangan AA — 1.5 V
 VAR-LR03/4BL,46288049733883,342.0,342,pack,4,Blister 4 kom.,228,57,safe,VAR-LR03/4BL,"VARTA Baterija alkalne AAA (LR03) — 1.5 V, 4 kom."
 VAR-LR06/BP4,46305917108475,342.0,342,pack,4,Blister 4 kom.,516,129,safe,VAR-LR06/BP4,VARTA Baterija alkalne mangan AA — 1.5 V
 VAR-LR14/2BL,46287861842171,383.0,383,pack,2,Blister 2 kom.,186,93,safe,VAR-LR14/2BL,VARTA Baterija alkalne mangan C — 1.5 V
 VAR-LR20/BP2,46287871901947,536.0,536,pack,2,Blister 2 kom.,112,56,safe,VAR-LR20/BP2,"VARTA Baterija alkalne mangan D (LR20) — 1.5 V, 2 kom."
 VAR-LR6/BP10,46279142113531,759.0,759,pack,10,Blister 10 kom.,120,12,safe,VAR-LR6/BP10,"Varta alkalne baterije AA — 1.5 V, 10 kom"
-VAR-NH-AA2100/BP4,46274325414139,1571.0,1571,pack,4,Blister 4 kom.,144,36,safe,VAR-NH-AA2100/BP4,"Varta punjive baterije AA 2100 mAh — 1.2 V, 2100 mAh, 4 kom"
-VAR-NH-AAA800/BP4,46274325774587,1187.0,1187,pack,4,Blister 4 kom.,104,26,safe,VAR-NH-AAA800/BP4,"Varta punjive baterije AAA 800 mAh — 1.2 V, 800 mAh, 4 kom"
+VAR-NH-AA2100/BP4,46274325414139,1571.0,1571,pack,4,Blister 4 kom.,264,66,safe,VAR-NH-AA2100/BP4,"Varta punjive baterije AA 2100 mAh — 1.2 V, 2100 mAh, 4 kom"
+VAR-NH-AAA800/BP4,46274325774587,1187.0,1187,pack,4,Blister 4 kom.,224,56,safe,VAR-NH-AAA800/BP4,"Varta punjive baterije AAA 800 mAh — 1.2 V, 800 mAh, 4 kom"
 VAR-P10,46279141261563,398.0,398,pack,6,Blister 6 kom.,157,26,safe,VAR-P10,"Powerone baterije za slušni aparat P10 — 1.45 V, 105 mAh, 6 kom"
 VAR-P675,46279139918075,398.0,398,pack,6,Blister 6 kom.,36,6,safe,VAR-P675,"Powerone baterije za slušni aparat P675 — 1.45 V, 650 mAh, 6 kom"
 VAR-VELR03/24,47064155291899,1360.0,1360,pack,24,Blister 24 kom.,264,11,safe,VAR-VELR03/24,"VARTA Alkalna baterija — AAA, 1.5 V"
