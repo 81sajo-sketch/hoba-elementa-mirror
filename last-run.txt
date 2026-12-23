@@ -1,10 +1,10 @@
-Last successful run: 2026-12-22T12:22:43Z
-feed: 8477
-matched: 130
-safe: 106
+Last successful run: 2026-12-23T11:57:55Z
+feed: 8472
+matched: 136
+safe: 112
 charger: 17
 big_swing: 0
 pakovanje_mismatch: 7
 no_feed_price: 0
-unit_pack: 69
+unit_pack: 75
 unit_single: 61
